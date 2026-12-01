@@ -696,25 +696,22 @@ network:
 
 ```bash
 network:
-  # renderer: NetworkManager
-   ethernets:
-    enp4s0:
-     dhcp4: no
-     addresses: [192.168.0.106/24]
-     optional: true
-     routes:
-      - to: default
-        via: 192.168.0.254
-     nameservers:
-      addresses: [114.114.114.114]
-
-    eno1:
-     dhcp4: no
-     addresses: [192.168.25.250/24]
-     optional: true
-     routes:
-      - to: default
-        via: 192.168.25.253
+    version: 2
+    renderer: NetworkManager
+    ethernets:
+        end0:
+            addresses:
+                - 192.168.4.1/24
+            nameservers:
+                addresses: [114.114.114.114, 8.8.8.8]
+        enP1p1s0:
+            addresses:
+                - 192.168.3.2/24
+            routes:
+                - to: default
+                  via: 192.168.3.1
+            nameservers:
+                addresses: [114.114.114.114, 8.8.8.8]
 ```
 
 > **ubuntu 22.04**
