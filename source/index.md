@@ -1,4 +1,5 @@
 # To dream and to achive.
+# 君子藏器，以钝示人，以锋策己。
 
 ![](img/love.jpg)
 
